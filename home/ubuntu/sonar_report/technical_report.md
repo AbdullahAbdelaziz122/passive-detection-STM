@@ -1,6 +1,5 @@
 # Passive Sonar Detection System: STM32H7 Firmware and Technical Report
 
-## Author: Manus AI
 
 ---
 
